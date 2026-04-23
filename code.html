@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+
+<html class="dark" dir="rtl" lang="ar"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Lexend:wght@300;400;500;600;700&amp;family=Noto+Sans+Arabic:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<style>
+        body {
+            font-family: 'Noto+Sans+Arabic', 'Lexend', sans-serif;
+            background-color: #0b1326;
+        }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+    </style>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-secondary-container": "#004d44",
+                        "outline": "#908f9e",
+                        "primary-container": "#818cf8",
+                        "inverse-surface": "#dae2fd",
+                        "surface-container-lowest": "#060e20",
+                        "on-surface": "#dae2fd",
+                        "secondary-container": "#03c6b2",
+                        "on-tertiary": "#233143",
+                        "surface-container-high": "#222a3d",
+                        "outline-variant": "#454653",
+                        "surface-bright": "#31394d",
+                        "on-error-container": "#ffdad6",
+                        "on-primary": "#131e8c",
+                        "on-primary-fixed-variant": "#2f3aa3",
+                        "tertiary": "#b9c8de",
+                        "surface-container": "#171f33",
+                        "surface": "#0b1326",
+                        "secondary-fixed": "#62fae3",
+                        "on-tertiary-fixed": "#0d1c2d",
+                        "error-container": "#93000a",
+                        "primary": "#bdc2ff",
+                        "surface-variant": "#2d3449",
+                        "secondary-fixed-dim": "#3cddc7",
+                        "tertiary-fixed": "#d4e4fa",
+                        "tertiary-container": "#8897ac",
+                        "error": "#ffb4ab",
+                        "on-primary-container": "#101b8a",
+                        "on-error": "#690005",
+                        "tertiary-fixed-dim": "#b9c8de",
+                        "on-primary-fixed": "#000767",
+                        "background": "#0b1326",
+                        "on-secondary": "#003731",
+                        "surface-dim": "#0b1326",
+                        "on-tertiary-container": "#212f40",
+                        "on-background": "#dae2fd",
+                        "surface-container-low": "#131b2e",
+                        "primary-fixed": "#e0e0ff",
+                        "inverse-primary": "#4953bc",
+                        "secondary": "#44e2cd",
+                        "on-tertiary-fixed-variant": "#39485a",
+                        "surface-tint": "#bdc2ff",
+                        "surface-container-highest": "#2d3449",
+                        "inverse-on-surface": "#283044",
+                        "on-secondary-fixed": "#00201c",
+                        "on-surface-variant": "#c6c5d5",
+                        "on-secondary-fixed-variant": "#005047",
+                        "primary-fixed-dim": "#bdc2ff"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "md": "16px",
+                        "xs": "4px",
+                        "xl": "32px",
+                        "margin": "32px",
+                        "unit": "8px",
+                        "sm": "8px",
+                        "lg": "24px",
+                        "gutter": "24px"
+                    },
+                    "fontFamily": {
+                        "label-sm": ["Lexend", "Noto Sans Arabic"],
+                        "headline-md": ["Lexend", "Noto Sans Arabic"],
+                        "label-md": ["Lexend", "Noto Sans Arabic"],
+                        "body-sm": ["Lexend", "Noto Sans Arabic"],
+                        "body-lg": ["Lexend", "Noto Sans Arabic"],
+                        "headline-lg": ["Lexend", "Noto Sans Arabic"],
+                        "body-md": ["Lexend", "Noto Sans Arabic"],
+                        "headline-xl": ["Lexend", "Noto Sans Arabic"]
+                    },
+                    "fontSize": {
+                        "label-sm": ["12px", {"lineHeight": "1", "fontWeight": "500"}],
+                        "headline-md": ["24px", {"lineHeight": "1.3", "fontWeight": "500"}],
+                        "label-md": ["14px", {"lineHeight": "1", "letterSpacing": "0.05em", "fontWeight": "500"}],
+                        "body-sm": ["14px", {"lineHeight": "1.5", "fontWeight": "400"}],
+                        "body-lg": ["18px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                        "headline-lg": ["32px", {"lineHeight": "1.25", "letterSpacing": "-0.01em", "fontWeight": "600"}],
+                        "body-md": ["16px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                        "headline-xl": ["40px", {"lineHeight": "1.2", "letterSpacing": "-0.02em", "fontWeight": "600"}]
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+</head>
+<body class="bg-background text-on-surface selection:bg-primary/30 selection:text-primary">
+<!-- TopAppBar -->
+<header class="fixed top-0 left-0 w-full z-50 flex items-center px-4 h-16 bg-[#0F172A] border-b border-slate-700/50">
+<div class="flex items-center w-full max-w-7xl mx-auto">
+<button class="flex items-center justify-center p-2 rounded-full hover:bg-slate-800 transition-colors active:scale-95 duration-150 text-[#818CF8]">
+<span class="material-symbols-outlined">arrow_forward</span>
+</button>
+<h1 class="font-lexend text-base font-semibold mr-4 text-slate-50">تفاصيل المكافأة</h1>
+</div>
+</header>
+<main class="pt-20 pb-32 px-4 max-w-7xl mx-auto">
+<!-- Hero Section: High Quality Visual -->
+<div class="relative w-full aspect-video rounded-xl overflow-hidden mb-8 border border-outline-variant/10 group shadow-2xl">
+<div class="absolute inset-0 bg-gradient-to-t from-surface via-transparent to-transparent z-10"></div>
+<img alt="Premium AI Summarizer Interface" class="w-full h-full object-cover transform transition-transform duration-700 group-hover:scale-105" data-alt="Futuristic holographic user interface of an AI summarizer with glowing blue and purple data waves, professional dark technology aesthetic" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC7CzSHgbcELfuDzjcLAzFMsBfYrq6wH64brwQJdjJvDbJ0gDsn3olpxBBlgJawXuGyXugZIG0JIhfbma60xuOk4vw4ByT4OlDuU83clJYt_cA8S320kCXQonUfAjoxt0xj_ol8uMhgzDfTsFKQ43DxkYPpWxbH8P9XV8wBrsaIqRhighRSWrarqKT7N9zO5nIscQEmDaxW55H4J7oTfDaJGt8wPGJcxJAC3OLhyAkdoCB1tt8AR0II8Vpa8bD0HpdxZa8zqNpZSxM"/>
+<div class="absolute bottom-6 right-6 z-20">
+<span class="px-4 py-1.5 rounded-full bg-secondary text-on-secondary-container font-label-md text-label-md shadow-lg">
+                    عضوية بريميوم
+                </span>
+</div>
+</div>
+<!-- Product Identity -->
+<section class="mb-8">
+<div class="flex flex-col md:flex-row md:items-center md:justify-between gap-4">
+<div>
+<h2 class="font-headline-lg text-headline-lg text-on-surface mb-1">Premium AI Summarizer</h2>
+<p class="font-body-md text-body-md text-primary-container">ملخص الذكاء الاصطناعي الاحترافي</p>
+</div>
+<div class="flex items-center gap-2 bg-surface-container px-6 py-3 rounded-xl border border-outline-variant/20">
+<span class="material-symbols-outlined text-secondary" style="font-variation-settings: 'FILL' 1;">generating_tokens</span>
+<span class="font-headline-md text-headline-md text-secondary">2,500</span>
+<span class="font-label-md text-label-md text-outline">Brain Coins</span>
+</div>
+</div>
+</section>
+<!-- Bento Grid Content -->
+<div class="grid grid-cols-1 md:grid-cols-12 gap-6">
+<!-- Main Description -->
+<div class="md:col-span-8 space-y-6">
+<div class="bg-surface-container p-6 rounded-xl border border-outline-variant/10">
+<h3 class="font-label-md text-label-md text-outline mb-4 flex items-center gap-2">
+<span class="material-symbols-outlined text-sm">description</span>
+                        عن المكافأة
+                    </h3>
+<p class="font-body-lg text-body-lg leading-relaxed text-on-surface-variant">
+                        احصل على وصول كامل لملخصات الأبحاث الطويلة بدقة فائقة لمدة شهر كامل. يشمل الملخصات الصوتية والترجمة الفورية لأكثر من 20 لغة. تم تصميم هذا المحرك لخدمة الباحثين والطلاب الذين يتعاملون مع كميات هائلة من المعلومات يومياً.
+                    </p>
+</div>
+<!-- Features Grid -->
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+<div class="bg-surface-container p-4 rounded-xl border border-outline-variant/10 flex items-start gap-4 hover:border-primary/30 transition-colors">
+<div class="w-12 h-12 rounded-lg bg-primary/10 flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-primary">verified</span>
+</div>
+<div>
+<p class="font-label-md text-label-md text-on-surface">دقة عالية جداً</p>
+<p class="font-body-sm text-body-sm text-outline">خوارزميات معالجة لغات طبيعية متقدمة</p>
+</div>
+</div>
+<div class="bg-surface-container p-4 rounded-xl border border-outline-variant/10 flex items-start gap-4 hover:border-primary/30 transition-colors">
+<div class="w-12 h-12 rounded-lg bg-secondary/10 flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-secondary">inventory_2</span>
+</div>
+<div>
+<p class="font-label-md text-label-md text-on-surface">دعم ملفات ضخمة</p>
+<p class="font-body-sm text-body-sm text-outline">رفع ملفات PDF تصل إلى 500 صفحة</p>
+</div>
+</div>
+<div class="bg-surface-container p-4 rounded-xl border border-outline-variant/10 flex items-start gap-4 hover:border-primary/30 transition-colors">
+<div class="w-12 h-12 rounded-lg bg-tertiary/10 flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-tertiary">ios_share</span>
+</div>
+<div>
+<p class="font-label-md text-label-md text-on-surface">تصدير بصيغ متعددة</p>
+<p class="font-body-sm text-body-sm text-outline">DOCX, PDF, Markdown</p>
+</div>
+</div>
+<div class="bg-surface-container p-4 rounded-xl border border-outline-variant/10 flex items-start gap-4 hover:border-primary/30 transition-colors">
+<div class="w-12 h-12 rounded-lg bg-primary-container/10 flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-primary-container">audio_file</span>
+</div>
+<div>
+<p class="font-label-md text-label-md text-on-surface">ملخصات صوتية احترافية</p>
+<p class="font-body-sm text-body-sm text-outline">استمع لملخصك بجودة استوديو</p>
+</div>
+</div>
+</div>
+</div>
+<!-- Redemption Steps -->
+<div class="md:col-span-4">
+<div class="bg-surface-container-high p-6 rounded-xl border border-primary/20 sticky top-24 shadow-xl">
+<h3 class="font-label-md text-label-md text-primary mb-6 flex items-center gap-2">
+<span class="material-symbols-outlined">help</span>
+                        كيفية الاستبدال
+                    </h3>
+<div class="space-y-6">
+<div class="flex gap-4">
+<div class="w-8 h-8 rounded-full bg-surface-container flex items-center justify-center font-bold text-primary shrink-0 border border-primary/30">١</div>
+<p class="font-body-md text-body-md text-on-surface-variant">اضغط على زر "استبدال الآن" في الأسفل لتأكيد العملية.</p>
+</div>
+<div class="flex gap-4">
+<div class="w-8 h-8 rounded-full bg-surface-container flex items-center justify-center font-bold text-primary shrink-0 border border-primary/30">٢</div>
+<p class="font-body-md text-body-md text-on-surface-variant">سيتم خصم النقاط فوراً من رصيد محفظتك الأكاديمية.</p>
+</div>
+<div class="flex gap-4">
+<div class="w-8 h-8 rounded-full bg-surface-container flex items-center justify-center font-bold text-primary shrink-0 border border-primary/30">٣</div>
+<p class="font-body-md text-body-md text-on-surface-variant">ستصلك رسالة تحتوي على كود التفعيل ورابط الوصول للخدمة.</p>
+</div>
+</div>
+<div class="mt-8 p-4 bg-primary/5 rounded-lg border border-primary/10">
+<div class="flex items-center gap-2 mb-2">
+<span class="material-symbols-outlined text-primary text-sm">info</span>
+<span class="font-label-sm text-label-sm text-primary">ملاحظة هامة</span>
+</div>
+<p class="text-xs text-outline leading-relaxed">
+                            هذه المكافأة صالحة للاستخدام لمرة واحدة فقط لمدة 30 يوماً من تاريخ التفعيل.
+                        </p>
+</div>
+</div>
+</div>
+</div>
+</main>
+<!-- Fixed Footer Action -->
+<footer class="fixed bottom-0 left-0 w-full z-50 h-24 bg-[#1E293B] border-t border-indigo-500/10 flex items-center px-6 shadow-[0_-10px_20px_rgba(0,0,0,0.4)]">
+<div class="max-w-7xl mx-auto w-full flex items-center justify-between gap-6"><div class="hidden md:block">
+<p class="font-label-sm text-label-sm text-outline">إجمالي التكلفة</p>
+<div class="flex items-center gap-1">
+<span class="font-headline-md text-headline-md text-secondary">2,500</span>
+<span class="font-label-md text-label-md text-outline">Brain Coins</span>
+</div>
+</div>
+<div class="flex flex-1 items-center gap-3">
+<button class="flex-1 h-14 rounded-xl border border-secondary text-secondary font-lexend font-bold text-lg flex items-center justify-center gap-3 hover:bg-secondary/10 active:scale-95 transition-all duration-200">
+<span>إهداء لصديق</span>
+<span class="material-symbols-outlined">card_giftcard</span>
+</button>
+<button class="flex-1 h-14 rounded-xl bg-primary-container text-on-primary-container font-lexend font-bold text-lg flex items-center justify-center gap-3 shadow-[0_0_20px_rgba(129,140,248,0.4)] hover:shadow-[0_0_30px_rgba(129,140,248,0.6)] hover:scale-[1.02] active:scale-95 transition-all duration-200">
+<span>استبدال الآن</span>
+<span class="material-symbols-outlined">rocket_launch</span>
+</button>
+</div></div>
+</footer>
+<!-- BottomNavBar (Optional suppressed on sub-page per rules, but included for context if top-level) -->
+<!-- According to rules: Suppress if sub-page featuring a Back action. This page has a back action. -->
+</body></html>
